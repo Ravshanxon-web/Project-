@@ -1,3 +1,4 @@
+
 # Logs
 logs
 *.log
@@ -7,12 +8,26 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# Dependencies
+node_modules/
+jspm_packages/
 
-# Editor directories and files
+# Build
+dist/
+dist-ssr/
+.output/
+.next/
+.nuxt/
+.vite/
+.vitepress/dist/
+
+# Local files
+*.local
+.env
+.env.*
+!.env.example
+
+# Editor
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -22,3 +37,34 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Runtime
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Cache
+.cache/
+.parcel-cache/
+.grunt/
+.fusebox/
+.firebase/
+.dynamodb/
+.turbo/
+.nx/cache/
+
+# Other
+*.tsbuildinfo
+.npm
+*.tgz
+.yarn-integrity
+.vscode-test/
+.pnpm-store/
+.pnp.*
+.astro/
