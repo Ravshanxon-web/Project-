@@ -1,5 +1,6 @@
 
 import "./Hero.css";
+import image3D from "../assets/3-D.png";
 
 function Hero() {
   return (
@@ -25,9 +26,7 @@ function Hero() {
       </div>
 
       <div className="hero-visual">
-        <div className="hero-circle">
-          <span>R.Q.</span>
-        </div>
+        <img src={image3D} alt="3D R.Q. illustration" />
       </div>
     </section>
   );
