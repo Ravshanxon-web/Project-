@@ -1,0 +1,33 @@
+
+.footer {
+  width: 100%;
+  min-height: 100px;
+  padding: 25px 6.3%;
+  background: #0d0d0d;
+  border-top: 1px solid #292929;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-left h2 {
+  color: #ff6336;
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+
+.footer-left p,
+.footer-center p,
+.footer-right p {
+  color: #999;
+  font-size: 11px;
+}
+
+@media (max-width: 650px) {
+  .footer {
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+  }
+}
