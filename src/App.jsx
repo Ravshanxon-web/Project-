@@ -5,6 +5,7 @@ import Technologies from "./components/Technologies";
 import About from "./components/About"
 import Journey from "./components/Journey";
 import Projects from "./components/Projects.";
+import BeyondCoding from "./components/BeyondCoding";
 import Gallery from "./components/Gallery";
 import News from "./components/News";
 import Footer from "./components/Footer";
@@ -20,6 +21,7 @@ function App() {
       <About/>
       <Journey/>
       <Projects/>
+      <BeyondCoding />
       <Gallery />
       <News />
       <Footer />
